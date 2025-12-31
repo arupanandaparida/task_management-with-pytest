@@ -1,0 +1,543 @@
+2025-12-31 11:34:51,667 - todo_app - INFO - home:43 - Rendering home page
+2025-12-31 11:34:55,449 - todo_app - INFO - edit_task_page:70 - Rendering edit task page for task ID: 3
+2025-12-31 11:34:55,518 - todo_app - INFO - get_task:134 - Retrieving task with ID: 3
+2025-12-31 11:34:55,520 - todo_app - INFO - get_task:141 - Task retrieved: 3
+2025-12-31 11:34:58,270 - todo_app - INFO - home:43 - Rendering home page
+2025-12-31 11:35:00,347 - todo_app - INFO - edit_task_page:70 - Rendering edit task page for task ID: 3
+2025-12-31 11:35:00,380 - todo_app - INFO - get_task:134 - Retrieving task with ID: 3
+2025-12-31 11:35:00,382 - todo_app - INFO - get_task:141 - Task retrieved: 3
+2025-12-31 11:35:01,632 - todo_app - INFO - home:43 - Rendering home page
+2025-12-31 11:43:36,823 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:43:36,891 - todo_app - INFO - <module>:240 - Local access:
+2025-12-31 11:43:36,892 - todo_app - INFO - <module>:241 -   - http://localhost:8000
+2025-12-31 11:43:36,892 - todo_app - INFO - <module>:242 -   - http://127.0.0.1:8000
+2025-12-31 11:43:36,892 - todo_app - INFO - <module>:243 - 
+2025-12-31 11:43:36,892 - todo_app - INFO - <module>:244 - Network access (share this with others):
+2025-12-31 11:43:36,892 - todo_app - INFO - <module>:245 -   - http://192.168.2.191:8000
+2025-12-31 11:43:36,892 - todo_app - INFO - <module>:246 - 
+2025-12-31 11:43:36,893 - todo_app - INFO - <module>:247 - API Documentation:
+2025-12-31 11:43:36,893 - todo_app - INFO - <module>:248 -   - Swagger UI: http://localhost:8000/docs
+2025-12-31 11:43:36,893 - todo_app - INFO - <module>:249 -   - ReDoc: http://localhost:8000/redoc
+2025-12-31 11:43:36,893 - todo_app - INFO - <module>:250 - 
+2025-12-31 11:43:36,893 - todo_app - INFO - <module>:251 - Health Check:
+2025-12-31 11:43:36,893 - todo_app - INFO - <module>:252 -   - http://localhost:8000/health
+2025-12-31 11:43:40,155 - todo_app - INFO - health_check:55 - Health check requested
+2025-12-31 11:45:24,528 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,561 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,626 - todo_app - INFO - health_check:55 - Health check requested
+2025-12-31 11:45:24,635 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,641 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:45:24,645 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,646 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,656 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,660 - todo_app - INFO - create_task:118 - Creating new task: Minimal Task
+2025-12-31 11:45:24,664 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,665 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,676 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,687 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,691 - todo_app - INFO - create_task:118 - Creating new task: No due date
+2025-12-31 11:45:24,695 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,696 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,774 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,777 - todo_app - INFO - create_task:118 - Creating new task: No status
+2025-12-31 11:45:24,782 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,782 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,802 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,815 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,830 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,832 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:45:24,838 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,840 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,845 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:45:24,850 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:45:24,850 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:45:24,853 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:45:24,855 - todo_app - INFO - get_tasks:149 - Retrieved 2 tasks
+2025-12-31 11:45:24,864 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,866 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:45:24,867 - todo_app - INFO - get_tasks:149 - Retrieved 0 tasks
+2025-12-31 11:45:24,876 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,878 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:45:24,882 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,882 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,885 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:45:24,893 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:45:24,894 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:45:24,896 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:45:24,897 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:45:24,906 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,909 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:45:24,914 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,914 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,917 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:45:24,922 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:45:24,923 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:45:24,926 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: completed
+2025-12-31 11:45:24,926 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:45:24,934 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,937 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: invalid
+2025-12-31 11:45:24,937 - todo_app - WARNING - get_tasks:142 - Invalid status filter: invalid
+2025-12-31 11:45:24,937 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 400 - Status must be 'pending' or 'completed'
+2025-12-31 11:45:24,947 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,950 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:45:24,957 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:24,958 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:24,961 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:45:24,962 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:45:24,971 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,975 - todo_app - INFO - get_task:161 - Retrieving task with ID: 99999
+2025-12-31 11:45:24,975 - todo_app - WARNING - get_task:165 - Task not found: 99999
+2025-12-31 11:45:24,976 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:45:24,983 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:24,998 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,000 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:45:25,007 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:25,008 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:25,011 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:45:25,016 - todo_app - INFO - update_task:124 - Task 1 updated successfully
+2025-12-31 11:45:25,017 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:45:25,027 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,030 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:45:25,034 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:25,034 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:25,052 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,055 - todo_app - INFO - create_task:118 - Creating new task: Test
+2025-12-31 11:45:25,060 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:25,061 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:25,073 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,076 - todo_app - INFO - update_task:180 - Updating task: 99999
+2025-12-31 11:45:25,077 - todo_app - WARNING - update_task:184 - Task not found for update: 99999
+2025-12-31 11:45:25,077 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:45:25,089 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,093 - todo_app - INFO - create_task:118 - Creating new task: To Delete
+2025-12-31 11:45:25,122 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:25,124 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:25,130 - todo_app - INFO - delete_task:208 - Deleting task: 1
+2025-12-31 11:45:25,146 - todo_app - INFO - delete_task:144 - Task 1 deleted successfully
+2025-12-31 11:45:25,147 - todo_app - INFO - delete_task:220 - Task deleted successfully: 1
+2025-12-31 11:45:25,154 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:45:25,156 - todo_app - WARNING - get_task:165 - Task not found: 1
+2025-12-31 11:45:25,156 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:45:25,167 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,171 - todo_app - INFO - delete_task:208 - Deleting task: 99999
+2025-12-31 11:45:25,172 - todo_app - WARNING - delete_task:212 - Task not found for deletion: 99999
+2025-12-31 11:45:25,173 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:45:25,182 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,196 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,199 - todo_app - INFO - create_task:118 - Creating new task: Lifecycle Task
+2025-12-31 11:45:25,204 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:25,205 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:25,209 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:45:25,210 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:45:25,228 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:45:25,230 - todo_app - INFO - create_task:118 - Creating new task: Task 0
+2025-12-31 11:45:25,235 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:45:25,236 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:45:25,239 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:45:25,245 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:45:25,245 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:45:25,248 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:45:25,253 - todo_app - INFO - create_task:61 - Task created with ID: 3
+2025-12-31 11:45:25,255 - todo_app - INFO - create_task:126 - Task created successfully with ID: 3
+2025-12-31 11:45:25,260 - todo_app - INFO - create_task:118 - Creating new task: Task 3
+2025-12-31 11:45:25,264 - todo_app - INFO - create_task:61 - Task created with ID: 4
+2025-12-31 11:45:25,265 - todo_app - INFO - create_task:126 - Task created successfully with ID: 4
+2025-12-31 11:45:25,268 - todo_app - INFO - create_task:118 - Creating new task: Task 4
+2025-12-31 11:45:25,274 - todo_app - INFO - create_task:61 - Task created with ID: 5
+2025-12-31 11:45:25,275 - todo_app - INFO - create_task:126 - Task created successfully with ID: 5
+2025-12-31 11:45:25,277 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:45:25,278 - todo_app - INFO - get_tasks:149 - Retrieved 5 tasks
+2025-12-31 11:45:25,280 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:45:25,281 - todo_app - INFO - get_tasks:149 - Retrieved 3 tasks
+2025-12-31 11:48:28,426 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,444 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,480 - todo_app - INFO - health_check:55 - Health check requested
+2025-12-31 11:48:28,493 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,498 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:48:28,502 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,503 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,512 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,517 - todo_app - INFO - create_task:118 - Creating new task: Minimal Task
+2025-12-31 11:48:28,524 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,525 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,535 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,554 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,567 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,583 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,596 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,608 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,611 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:48:28,616 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,616 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,621 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:48:28,625 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:48:28,626 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:48:28,629 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:48:28,631 - todo_app - INFO - get_tasks:149 - Retrieved 2 tasks
+2025-12-31 11:48:28,641 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,643 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:48:28,644 - todo_app - INFO - get_tasks:149 - Retrieved 0 tasks
+2025-12-31 11:48:28,656 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,658 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:48:28,663 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,664 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,668 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:48:28,672 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:48:28,673 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:48:28,676 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:48:28,676 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:48:28,687 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,690 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:48:28,695 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,696 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,701 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:48:28,706 - todo_app - INFO - create_task:61 - Task created with ID: 2
+2025-12-31 11:48:28,707 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:48:28,710 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: completed
+2025-12-31 11:48:28,711 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:48:28,721 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,723 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: invalid
+2025-12-31 11:48:28,724 - todo_app - WARNING - get_tasks:142 - Invalid status filter: invalid
+2025-12-31 11:48:28,724 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 400 - Status must be 'pending' or 'completed'
+2025-12-31 11:48:28,733 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,737 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:48:28,742 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,742 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,746 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:48:28,746 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:48:28,758 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,760 - todo_app - INFO - get_task:161 - Retrieving task with ID: 99999
+2025-12-31 11:48:28,761 - todo_app - WARNING - get_task:165 - Task not found: 99999
+2025-12-31 11:48:28,761 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:48:28,771 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,783 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,787 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:48:28,792 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,792 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,795 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:48:28,801 - todo_app - INFO - update_task:124 - Task 1 updated successfully
+2025-12-31 11:48:28,802 - todo_app - WARNING - update_task:198 - Validation error updating task 1: 1 validation error for Task
+due_date
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-12-31 11:48:28,803 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 400 - 1 validation error for Task
+due_date
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type
+2025-12-31 11:48:28,880 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:48:28,884 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:48:28,890 - todo_app - INFO - create_task:61 - Task created with ID: 1
+2025-12-31 11:48:28,891 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:48:28,893 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:48:28,894 - todo_app - ERROR - update_task:128 - Error updating task 1: NOT NULL constraint failed: tasks.title
+2025-12-31 11:48:28,894 - todo_app - ERROR - update_task:201 - Error updating task 1: NOT NULL constraint failed: tasks.title
+Traceback (most recent call last):
+  File "C:\Users\arupa\Desktop\Assignment\main.py", line 187, in update_task
+    success = db.update_task(task_id, task)
+  File "C:\Users\arupa\Desktop\Assignment\app\database.py", line 113, in update_task
+    cursor.execute("""
+    ~~~~~~~~~~~~~~^^^^
+        UPDATE tasks
+        ^^^^^^^^^^^^
+        SET title = ?, description = ?, due_date = ?, status = ?
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        WHERE id = ?
+        ^^^^^^^^^^^^
+    """, (task.title, task.description, task.due_date, task.status, task_id))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: NOT NULL constraint failed: tasks.title
+2025-12-31 11:48:28,902 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 500 - Failed to update task
+2025-12-31 11:56:17,321 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:17,413 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:17,426 - todo_app - INFO - health_check:55 - Health check requested
+2025-12-31 11:56:17,587 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:17,594 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:56:17,599 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:17,600 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:17,764 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:17,767 - todo_app - INFO - create_task:118 - Creating new task: Minimal Task
+2025-12-31 11:56:17,772 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:17,773 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:17,934 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,108 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,281 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,445 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,622 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,777 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,779 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:56:18,783 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:18,783 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:18,786 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:56:18,790 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:56:18,791 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:56:18,794 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:56:18,795 - todo_app - INFO - get_tasks:149 - Retrieved 2 tasks
+2025-12-31 11:56:18,957 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:18,961 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:56:18,961 - todo_app - INFO - get_tasks:149 - Retrieved 0 tasks
+2025-12-31 11:56:19,120 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:19,124 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:56:19,129 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:19,129 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:19,132 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:56:19,136 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:56:19,136 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:56:19,139 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:56:19,139 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:56:19,304 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:19,307 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:56:19,311 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:19,312 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:19,315 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:56:19,319 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:56:19,319 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:56:19,322 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: completed
+2025-12-31 11:56:19,323 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:56:19,477 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:19,479 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: invalid
+2025-12-31 11:56:19,480 - todo_app - WARNING - get_tasks:142 - Invalid status filter: invalid
+2025-12-31 11:56:19,480 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 400 - Status must be 'pending' or 'completed'
+2025-12-31 11:56:19,634 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:19,636 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:56:19,641 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:19,642 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:19,646 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:56:19,646 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:56:19,802 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:19,807 - todo_app - INFO - get_task:161 - Retrieving task with ID: 99999
+2025-12-31 11:56:19,808 - todo_app - WARNING - get_task:165 - Task not found: 99999
+2025-12-31 11:56:19,808 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:56:19,981 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:20,142 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:20,145 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:56:20,153 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:20,156 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:20,166 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:56:20,178 - todo_app - INFO - update_task:150 - Task 1 updated successfully
+2025-12-31 11:56:20,180 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:56:20,342 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:20,348 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:56:20,356 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:20,357 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:20,361 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:56:20,366 - todo_app - INFO - update_task:150 - Task 1 updated successfully
+2025-12-31 11:56:20,367 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:56:20,522 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:20,525 - todo_app - INFO - create_task:118 - Creating new task: Test
+2025-12-31 11:56:20,537 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:20,538 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:20,698 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:20,700 - todo_app - INFO - update_task:180 - Updating task: 99999
+2025-12-31 11:56:20,701 - todo_app - WARNING - update_task:184 - Task not found for update: 99999
+2025-12-31 11:56:20,701 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:56:20,853 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:20,856 - todo_app - INFO - create_task:118 - Creating new task: To Delete
+2025-12-31 11:56:20,863 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:20,865 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:20,872 - todo_app - INFO - delete_task:208 - Deleting task: 1
+2025-12-31 11:56:20,878 - todo_app - INFO - delete_task:173 - Task 1 deleted successfully
+2025-12-31 11:56:20,878 - todo_app - INFO - delete_task:220 - Task deleted successfully: 1
+2025-12-31 11:56:20,881 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:56:20,882 - todo_app - WARNING - get_task:165 - Task not found: 1
+2025-12-31 11:56:20,882 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:56:21,037 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:21,041 - todo_app - INFO - delete_task:208 - Deleting task: 99999
+2025-12-31 11:56:21,042 - todo_app - WARNING - delete_task:212 - Task not found for deletion: 99999
+2025-12-31 11:56:21,042 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:56:21,212 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:21,408 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:21,411 - todo_app - INFO - create_task:118 - Creating new task: Lifecycle Task
+2025-12-31 11:56:21,416 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:21,417 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:21,420 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:56:21,422 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:56:21,425 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:56:21,430 - todo_app - INFO - update_task:150 - Task 1 updated successfully
+2025-12-31 11:56:21,430 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:56:21,433 - todo_app - INFO - delete_task:208 - Deleting task: 1
+2025-12-31 11:56:21,437 - todo_app - INFO - delete_task:173 - Task 1 deleted successfully
+2025-12-31 11:56:21,437 - todo_app - INFO - delete_task:220 - Task deleted successfully: 1
+2025-12-31 11:56:21,440 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:56:21,441 - todo_app - WARNING - get_task:165 - Task not found: 1
+2025-12-31 11:56:21,441 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:56:21,612 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:21,620 - todo_app - INFO - create_task:118 - Creating new task: Task 0
+2025-12-31 11:56:21,632 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:56:21,634 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:56:21,639 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:56:21,646 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:56:21,647 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:56:21,650 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:56:21,655 - todo_app - INFO - create_task:62 - Task created with ID: 3
+2025-12-31 11:56:21,656 - todo_app - INFO - create_task:126 - Task created successfully with ID: 3
+2025-12-31 11:56:21,659 - todo_app - INFO - create_task:118 - Creating new task: Task 3
+2025-12-31 11:56:21,664 - todo_app - INFO - create_task:62 - Task created with ID: 4
+2025-12-31 11:56:21,664 - todo_app - INFO - create_task:126 - Task created successfully with ID: 4
+2025-12-31 11:56:21,667 - todo_app - INFO - create_task:118 - Creating new task: Task 4
+2025-12-31 11:56:21,672 - todo_app - INFO - create_task:62 - Task created with ID: 5
+2025-12-31 11:56:21,673 - todo_app - INFO - create_task:126 - Task created successfully with ID: 5
+2025-12-31 11:56:21,675 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:56:21,676 - todo_app - INFO - get_tasks:149 - Retrieved 5 tasks
+2025-12-31 11:56:21,678 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:56:21,679 - todo_app - INFO - get_tasks:149 - Retrieved 3 tasks
+2025-12-31 11:56:27,705 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:56:27,720 - todo_app - INFO - <module>:240 - Local access:
+2025-12-31 11:56:27,720 - todo_app - INFO - <module>:241 -   - http://localhost:8000
+2025-12-31 11:56:27,720 - todo_app - INFO - <module>:242 -   - http://127.0.0.1:8000
+2025-12-31 11:56:27,720 - todo_app - INFO - <module>:243 - 
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:244 - Network access (share this with others):
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:245 -   - http://192.168.2.191:8000
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:246 - 
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:247 - API Documentation:
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:248 -   - Swagger UI: http://localhost:8000/docs
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:249 -   - ReDoc: http://localhost:8000/redoc
+2025-12-31 11:56:27,721 - todo_app - INFO - <module>:250 - 
+2025-12-31 11:56:27,722 - todo_app - INFO - <module>:251 - Health Check:
+2025-12-31 11:56:27,722 - todo_app - INFO - <module>:252 -   - http://localhost:8000/health
+2025-12-31 11:56:30,634 - todo_app - INFO - health_check:55 - Health check requested
+2025-12-31 11:56:34,977 - todo_app - INFO - home:70 - Rendering home page
+2025-12-31 11:56:37,025 - todo_app - INFO - add_task_page:84 - Rendering add task page
+2025-12-31 11:57:03,704 - todo_app - INFO - create_task:118 - Creating new task: test1
+2025-12-31 11:57:03,717 - todo_app - INFO - create_task:62 - Task created with ID: 4
+2025-12-31 11:57:03,719 - todo_app - INFO - create_task:126 - Task created successfully with ID: 4
+2025-12-31 11:57:03,737 - todo_app - INFO - home:70 - Rendering home page
+2025-12-31 11:57:08,908 - todo_app - INFO - edit_task_page:97 - Rendering edit task page for task ID: 3
+2025-12-31 11:57:08,942 - todo_app - INFO - get_task:161 - Retrieving task with ID: 3
+2025-12-31 11:57:08,949 - todo_app - INFO - get_task:168 - Task retrieved: 3
+2025-12-31 11:57:11,695 - todo_app - INFO - update_task:180 - Updating task: 3
+2025-12-31 11:57:11,715 - todo_app - INFO - update_task:150 - Task 3 updated successfully
+2025-12-31 11:57:11,721 - todo_app - INFO - update_task:193 - Task updated successfully: 3
+2025-12-31 11:57:11,749 - todo_app - INFO - home:70 - Rendering home page
+2025-12-31 11:57:21,973 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:22,069 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:22,081 - todo_app - INFO - health_check:55 - Health check requested
+2025-12-31 11:57:22,231 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:22,237 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:57:22,241 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:22,243 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:22,413 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:22,415 - todo_app - INFO - create_task:118 - Creating new task: Minimal Task
+2025-12-31 11:57:22,420 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:22,420 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:22,581 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:22,770 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:22,940 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,104 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,262 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,427 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,431 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:57:23,436 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:23,437 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:23,441 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:57:23,445 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:57:23,446 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:57:23,448 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:57:23,449 - todo_app - INFO - get_tasks:149 - Retrieved 2 tasks
+2025-12-31 11:57:23,613 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,617 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:57:23,618 - todo_app - INFO - get_tasks:149 - Retrieved 0 tasks
+2025-12-31 11:57:23,775 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,778 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:57:23,783 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:23,784 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:23,787 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:57:23,791 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:57:23,791 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:57:23,794 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:57:23,794 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:57:23,943 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:23,946 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:57:23,950 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:23,951 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:23,955 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:57:23,960 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:57:23,961 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:57:23,964 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: completed
+2025-12-31 11:57:23,965 - todo_app - INFO - get_tasks:149 - Retrieved 1 tasks
+2025-12-31 11:57:24,121 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:24,128 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: invalid
+2025-12-31 11:57:24,129 - todo_app - WARNING - get_tasks:142 - Invalid status filter: invalid
+2025-12-31 11:57:24,130 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 400 - Status must be 'pending' or 'completed'
+2025-12-31 11:57:24,290 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:24,293 - todo_app - INFO - create_task:118 - Creating new task: Test Task
+2025-12-31 11:57:24,305 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:24,306 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:24,309 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:57:24,310 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:57:24,459 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:24,461 - todo_app - INFO - get_task:161 - Retrieving task with ID: 99999
+2025-12-31 11:57:24,462 - todo_app - WARNING - get_task:165 - Task not found: 99999
+2025-12-31 11:57:24,462 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:57:24,630 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:24,798 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:24,801 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:57:24,806 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:24,807 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:24,810 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:57:24,814 - todo_app - INFO - update_task:150 - Task 1 updated successfully
+2025-12-31 11:57:24,815 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:57:24,981 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:24,985 - todo_app - INFO - create_task:118 - Creating new task: Original Title
+2025-12-31 11:57:24,991 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:24,992 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:24,995 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:57:25,000 - todo_app - INFO - update_task:150 - Task 1 updated successfully
+2025-12-31 11:57:25,001 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:57:25,166 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:25,170 - todo_app - INFO - create_task:118 - Creating new task: Test
+2025-12-31 11:57:25,175 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:25,176 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:25,332 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:25,336 - todo_app - INFO - update_task:180 - Updating task: 99999
+2025-12-31 11:57:25,337 - todo_app - WARNING - update_task:184 - Task not found for update: 99999
+2025-12-31 11:57:25,337 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:57:25,499 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:25,501 - todo_app - INFO - create_task:118 - Creating new task: To Delete
+2025-12-31 11:57:25,506 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:25,507 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:25,509 - todo_app - INFO - delete_task:208 - Deleting task: 1
+2025-12-31 11:57:25,514 - todo_app - INFO - delete_task:173 - Task 1 deleted successfully
+2025-12-31 11:57:25,514 - todo_app - INFO - delete_task:220 - Task deleted successfully: 1
+2025-12-31 11:57:25,517 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:57:25,517 - todo_app - WARNING - get_task:165 - Task not found: 1
+2025-12-31 11:57:25,517 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:57:25,700 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:25,705 - todo_app - INFO - delete_task:208 - Deleting task: 99999
+2025-12-31 11:57:25,706 - todo_app - WARNING - delete_task:212 - Task not found for deletion: 99999
+2025-12-31 11:57:25,706 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:57:25,869 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:26,038 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:26,042 - todo_app - INFO - create_task:118 - Creating new task: Lifecycle Task
+2025-12-31 11:57:26,051 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:26,052 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:26,055 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:57:26,055 - todo_app - INFO - get_task:168 - Task retrieved: 1
+2025-12-31 11:57:26,057 - todo_app - INFO - update_task:180 - Updating task: 1
+2025-12-31 11:57:26,061 - todo_app - INFO - update_task:150 - Task 1 updated successfully
+2025-12-31 11:57:26,062 - todo_app - INFO - update_task:193 - Task updated successfully: 1
+2025-12-31 11:57:26,065 - todo_app - INFO - delete_task:208 - Deleting task: 1
+2025-12-31 11:57:26,069 - todo_app - INFO - delete_task:173 - Task 1 deleted successfully
+2025-12-31 11:57:26,069 - todo_app - INFO - delete_task:220 - Task deleted successfully: 1
+2025-12-31 11:57:26,072 - todo_app - INFO - get_task:161 - Retrieving task with ID: 1
+2025-12-31 11:57:26,072 - todo_app - WARNING - get_task:165 - Task not found: 1
+2025-12-31 11:57:26,072 - todo_app - ERROR - http_exception_handler:36 - HTTP error: 404 - Task not found
+2025-12-31 11:57:26,242 - todo_app - INFO - _init_db:41 - Database initialized successfully
+2025-12-31 11:57:26,245 - todo_app - INFO - create_task:118 - Creating new task: Task 0
+2025-12-31 11:57:26,250 - todo_app - INFO - create_task:62 - Task created with ID: 1
+2025-12-31 11:57:26,251 - todo_app - INFO - create_task:126 - Task created successfully with ID: 1
+2025-12-31 11:57:26,253 - todo_app - INFO - create_task:118 - Creating new task: Task 1
+2025-12-31 11:57:26,258 - todo_app - INFO - create_task:62 - Task created with ID: 2
+2025-12-31 11:57:26,258 - todo_app - INFO - create_task:126 - Task created successfully with ID: 2
+2025-12-31 11:57:26,261 - todo_app - INFO - create_task:118 - Creating new task: Task 2
+2025-12-31 11:57:26,266 - todo_app - INFO - create_task:62 - Task created with ID: 3
+2025-12-31 11:57:26,267 - todo_app - INFO - create_task:126 - Task created successfully with ID: 3
+2025-12-31 11:57:26,270 - todo_app - INFO - create_task:118 - Creating new task: Task 3
+2025-12-31 11:57:26,274 - todo_app - INFO - create_task:62 - Task created with ID: 4
+2025-12-31 11:57:26,274 - todo_app - INFO - create_task:126 - Task created successfully with ID: 4
+2025-12-31 11:57:26,278 - todo_app - INFO - create_task:118 - Creating new task: Task 4
+2025-12-31 11:57:26,282 - todo_app - INFO - create_task:62 - Task created with ID: 5
+2025-12-31 11:57:26,283 - todo_app - INFO - create_task:126 - Task created successfully with ID: 5
+2025-12-31 11:57:26,286 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: None
+2025-12-31 11:57:26,286 - todo_app - INFO - get_tasks:149 - Retrieved 5 tasks
+2025-12-31 11:57:26,288 - todo_app - INFO - get_tasks:139 - Retrieving tasks with filter: pending
+2025-12-31 11:57:26,289 - todo_app - INFO - get_tasks:149 - Retrieved 3 tasks
